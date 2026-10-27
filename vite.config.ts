@@ -8,9 +8,6 @@ export default defineConfig(({mode}) => {
   return {
     base: './', // GitHub Pagesなどのサブディレクトリでも動くように相対パスに設定
     plugins: [react(), tailwindcss()],
-    define: {
-      'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY),
-    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
