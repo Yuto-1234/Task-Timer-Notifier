@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task Timer Notifier</title>
+    <meta name="description" content="タスクを入力してタイマーをセットし、時間になると音とポップアップで通知するアプリです。">
+    <meta property="og:title" content="Task Timer Notifier">
+    <meta property="og:description" content="タスクを入力してタイマーをセットし、時間になると音とポップアップで通知するアプリです。">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- React & ReactDOM CDN -->
@@ -23,7 +26,7 @@
         }
     </style>
 </head>
-<body class="bg-sky-100 text-slate-800 min-h-screen">
+<body class="bg-green-100 text-slate-800 min-h-screen">
     <div id="root"></div>
 
     <script type="text/babel">
@@ -240,7 +243,7 @@
             };
 
             return (
-                <div className="min-h-screen bg-gradient-to-b from-sky-200/70 via-sky-100 to-cyan-50/80 p-4 md:p-8">
+                <div className="min-h-screen bg-gradient-to-b from-green-200/70 via-green-100 to-emerald-50/80 p-4 md:p-8">
                     <audio ref={audioRef} />
                     <audio ref={silentAudioRef} src={SILENT_SOUND} loop />
                     <div className="max-w-2xl mx-auto">
